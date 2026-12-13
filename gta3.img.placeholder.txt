@@ -1,0 +1,1 @@
+Place clean GTA3.IMG here before building/distributing.

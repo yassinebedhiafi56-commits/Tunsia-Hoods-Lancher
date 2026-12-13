@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Tunisia Hoods Launcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-red"></div>
+    <div class="glow-blue"></div>
+
+    <div class="launcher-container">
+        <header>
+            <div class="brand">
+                <h1>TUNISIA <span>HOODS</span></h1>
+                <p class="subtitle">MOBILE ROLEPLAY • ANTI-CHEAT PROTECTED</p>
+            </div>
+            <div class="server-badge">
+                <span class="dot"></span>
+                <span id="server-status">ONLINE • 142/200</span>
+            </div>
+        </header>
+
+        <main class="glass-card">
+            <div id="discord-section">
+                <div id="discord-unlinked">
+                    <p class="info-text">Verify your identity via Discord to access the server.</p>
+                    <button id="btn-discord" class="discord-btn" onclick="triggerDiscordLogin()">
+                        LOGIN WITH DISCORD
+                    </button>
+                </div>
+
+                <div id="discord-linked" class="hidden">
+                    <div class="discord-profile">
+                        <img id="discord-avatar" src="" alt="Avatar">
+                        <div>
+                            <span class="verified-tag">✓ VERIFIED DISCORD</span>
+                            <h3 id="discord-username">Username</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>CHARACTER IDENTITY (ROLEPLAY NAME)</label>
+                <div class="name-row">
+                    <input type="text" id="first-name" class="name-box highlight" placeholder="FirstName (e.g. Aziz)" value="Aziz" maxlength="12">
+                    <span class="underscore">_</span>
+                    <input type="text" id="last-name" class="name-box highlight" placeholder="LastName (e.g. BenAli)" value="BenAli" maxlength="12">
+                </div>
+                <small id="error-msg" class="error-text"></small>
+            </div>
+
+            <div class="action-area">
+                <div class="ac-status" id="ac-status">
+                    TH-Guard Anti-Cheat: <span>READY (NO CHEAT)</span>
+                </div>
+                <button id="btn-play" class="play-btn" onclick="launchGame()">
+                    CONNECT TO SERVER
+                </button>
+            </div>
+        </main>
+
+        <footer>
+            <span>Direct Connect: <b>play.tunisiahoods.tn:7777</b></span>
+            <span>TunisiaHoodsLauncher • v2.4.0-PRO</span>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
